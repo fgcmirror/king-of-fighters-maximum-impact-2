@@ -1,0 +1,13 @@
+body {
+	color: #000000;
+	background: url(img/back_image.jpg) no-repeat fixed;
+	margin: 0px;
+	padding: 0px;
+}
+p {
+	font-size: 12px;
+	line-height: 140%;
+	color: #000000;
+	padding-left: 10px;
+	padding-right: 168px;
+}

@@ -1,0 +1,22 @@
+2026-05-03 01:14:57 URL:http://localhost:8765/ [2107/2107] -> "localhost:8765/index.html.tmp.tmp" [1]
+http://localhost:8765/robots.txt:
+2026-05-03 01:14:57 ERROR 404: File not found.
+2026-05-03 01:14:57 URL: http://localhost:8765/common.js 200 OK
+unlink: No such file or directory
+2026-05-03 01:14:57 URL: http://localhost:8765/system/ruffle/ruffle.js 200 OK
+unlink: No such file or directory
+2026-05-03 01:14:57 URL: http://localhost:8765/common/main_bg_left.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:14:57 URL: http://localhost:8765/img/base.swf 200 OK
+unlink: No such file or directory
+2026-05-03 01:14:57 URL: http://localhost:8765/common/main_bg_right.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:14:57 URL: http://localhost:8765/common/spacer.gif 200 OK
+unlink: No such file or directory
+2026-05-03 01:14:57 URL: http://localhost:8765/common/bana_mmbb.jpg 200 OK
+unlink: No such file or directory
+Found no broken links.
+
+FINISHED --2026-05-03 01:14:57--
+Total wall clock time: 0.01s
+Downloaded: 1 files, 2.1K in 0s (8.27 MB/s)
